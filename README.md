@@ -10,7 +10,7 @@ Passionate about building clean, maintainable, and scalable web applications. I 
 - 🌱 Currently learning: advanced Angular patterns and scalable Spring Boot architectures.
 - 🎨 I enjoy bringing an artistic, user-centered approach keeping codebases maintainable and well-tested.
 - 📫 Email: abhishekkadam1061@gmail.com
-- 🌐 Portfolio: https://abhishek1061.github.io/Portfolio/
+- 🌐 Portfolio:[ https://abhishek1061.github.io/Portfolio/](https://abhishek1061.github.io/PersonalPortfolio/)
 - 📄 Resume: https://drive.google.com/file/d/1k-9IVPT7JgQVeOlXuneUMYtaq0HJB3py/view?usp=sharing
 
 ---
